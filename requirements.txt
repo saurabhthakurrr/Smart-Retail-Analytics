@@ -1,0 +1,6 @@
+streamline
+pandas
+numpy
+matplotlib
+scikit-learn
+openpyxl
